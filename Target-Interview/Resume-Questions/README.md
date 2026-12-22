@@ -11,6 +11,7 @@ Every line on the resume is fair game. The interviewer will pick lines and ask *
 | 03 | [Work Experience Bullets](03-Work-Experience-Questions.md) | Each QBurst bullet: Redux + REST, chat UI, reusable components, Axios interceptors, QuickSight, 80% coverage |
 | 04 | [Project Deep Dives](04-Project-Deep-Dives.md) | All 6 projects: Kiro Workbook Builder, Secret Santa, Procurement (Keycloak, feature flags, PDF, infinite dropdown), Multimodal LLM chat, Social Platform, RFP/QuickSight |
 | 05 | [Tricky, Cross-Examination & Red-Flag Questions](05-Tricky-and-Red-Flag-Questions.md) | Claims they may challenge ("Senior" at 3 years, 60%, 80%), gaps, "why leave", salary, questions to ask them (**answers included**) |
+| 10 | [Project Bullet Q&A](10-Project-Bullet-QA.md) | **Single doc:** every question for every project bullet, with collapsible answers (self-test, then reveal) |
 
 ### ✅ Answers
 

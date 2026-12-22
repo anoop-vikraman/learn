@@ -141,6 +141,7 @@ Client → Load Balancer → App servers (stateless) → Cache (Redis: code → 
 - Presence (online/typing) via ephemeral events.
 - Scaling WebSockets: sticky sessions or a pub/sub (Redis) between socket servers.
 - Offline: queue messages in IndexedDB, send on reconnect.
+- 👉 Deep dive (reconnect hook, scaling, auth, delivery guarantees): [17-WebSockets-Realtime](17-WebSockets-Realtime.md)
 
 ---
 

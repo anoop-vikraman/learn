@@ -93,6 +93,7 @@ api.interceptors.response.use(
   3. App exchanges `code` + `code_verifier` for tokens.
 - The old **Implicit flow** is deprecated.
 - **SSO**: one login for many apps (Okta, Auth0, Azure AD, Keycloak).
+- 👉 Full deep dive with Google sign-in code: [15-OAuth-Google-Authentication](15-OAuth-Google-Authentication.md)
 
 ---
 

@@ -144,6 +144,43 @@
 119. **Speed up builds?** Filesystem cache, swc/esbuild-loader, `include`/`exclude`, cheaper source maps, Rspack.
 120. **Why is Vite faster in dev?** Native ESM on demand + esbuild pre-bundling; no full bundle before serving.
 
+## OAuth / Google Auth
+121. **OAuth 2.0?** Delegated, scoped, revocable authorization via access tokens; no password sharing.
+122. **OAuth vs OIDC?** Authorization (access token) vs authentication layer on top (ID token JWT).
+123. **Recommended flow for SPAs?** Authorization Code + PKCE.
+124. **PKCE?** code_verifier → SHA-256 → code_challenge; a stolen auth code is useless without the verifier.
+125. **`state` vs `nonce`?** `state` stops CSRF on the callback; `nonce` stops ID token replay.
+126. **Implicit flow?** Deprecated: tokens in the URL, no refresh token.
+127. **Google sign-in, safely?** GIS button → ID token → backend `verifyIdToken` (check aud) → upsert by `sub` → our HttpOnly session cookie.
+128. **Primary user key from Google?** `sub` (stable), not email.
+129. **Google refresh token?** `access_type=offline` (+ `prompt=consent`); store encrypted server-side.
+130. **Client secret location?** Backend only. Never with a `VITE_`/`NEXT_PUBLIC_` prefix.
+131. **Logout with Google login?** Destroy our session; don't sign the user out of Google; `disableAutoSelect` for One Tap.
+132. **Google via Keycloak?** Identity brokering: Google is an IdP in Keycloak, and the app still gets Keycloak tokens.
+
+## n8n
+133. **n8n?** Fair-code, self-hostable workflow automation: visual nodes, 400+ integrations, JS/Python code, AI agents.
+134. **Data between nodes?** An array of items `{ json, binary }`; nodes run once per item.
+135. **Reference an earlier node?** `{{ $('Node Name').item.json.field }}`.
+136. **Code node return?** `[{ json: {...} }]`.
+137. **Test vs production webhook?** Test works only while listening in the editor; production works only when the workflow is active.
+138. **Error handling?** Retry On Fail, error output branch, Error Trigger workflow.
+139. **Scaling?** Queue mode: Redis + workers + Postgres.
+140. **AI Agent vs LLM Chain?** The agent loops and calls tools (with memory); the chain is a single prompt → response.
+141. **n8n vs Zapier?** Self-host + code + per-execution pricing vs cloud-only, simple, per-task pricing.
+
+## WebSockets / Real-Time
+142. **WebSocket?** A persistent full-duplex connection over one TCP connection, via an HTTP Upgrade (101).
+143. **SSE vs WebSocket?** One-way server push over HTTP with auto-reconnect vs bidirectional, lower latency.
+144. **Long polling?** The request stays open until data arrives, then the client re-requests.
+145. **Reconnect strategy?** Exponential backoff + jitter, then resync missed messages.
+146. **Why heartbeat?** Detect half-open connections; keep proxies from killing idle ones.
+147. **WS auth?** Cookie + Origin check, a short-lived ticket, first-message auth, or the Socket.IO auth payload. The browser can't set headers.
+148. **CSWSH?** Cross-Site WebSocket Hijacking: validate Origin, because CORS doesn't apply.
+149. **Scale WS?** A Redis/Kafka pub/sub backplane + an LB that supports Upgrade (+ sticky sessions if needed).
+150. **Socket.IO = WebSocket?** No. Its own protocol on top: rooms, acks, reconnect, polling fallback.
+151. **WS in React?** One connection (provider/hook), cleanup in the effect, a ref for the handler, functional setState.
+
 ---
 
 ## 🗣️ Behavioural Lines to Have Ready

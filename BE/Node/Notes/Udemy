@@ -1,0 +1,6 @@
+# Install node
+- Install it from web
+
+# Create first project:
+npm init -y
+- Create a project with default values . It basically just creates a package.json

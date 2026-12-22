@@ -20,6 +20,9 @@ Focused material for this interview's topics. Each file follows the same pattern
 | 12 | [Micro-Frontends, Monorepo & Microservices](12-Micro-Frontends-Monorepo-Architecture.md) | Monolith vs monorepo vs MFE, Nx/Turborepo, Module Federation, BFF, API gateway |
 | 13 | [Tree Shaking & Dead Code Removal](13-Tree-Shaking-Dead-Code-Bundling.md) | ESM, `sideEffects`, DCE, Knip, bundle analysis, chunk splitting |
 | 14 | [Webpack](14-Webpack.md) | Entry/output/loaders/plugins, full React+TS config, internals, code splitting, hashing, HMR, Webpack 5, build speed, Webpack vs Vite, common errors |
+| 15 | [OAuth 2.0 & Google Authentication](15-OAuth-Google-Authentication.md) | OAuth vs OIDC, roles, grant types, Auth Code + PKCE step by step, tokens, Google sign-in (GIS, backend verification, code flow, Auth.js, Firebase, Keycloak brokering), security, logout |
+| 16 | [n8n Workflow Automation](16-n8n-Workflow-Automation.md) | Concepts, items data model, expressions, key nodes, Code node, webhooks with React, AI Agent/RAG/MCP, error handling, self-hosting & queue mode, n8n vs Zapier/code |
+| 17 | [WebSockets & Real-Time](17-WebSockets-Realtime.md) | Polling vs long polling vs SSE vs WS, handshake & frames, browser API, production React hook (reconnect/heartbeat/queue), Node `ws` & Socket.IO, scaling with pub/sub, auth & CSWSH, delivery guarantees, SSE & LLM streaming |
 
 ### 📄 Resume-Based Questions → [Resume-Questions/](Resume-Questions/README.md)
 Every question that could come from your resume: intro and behavioural, each skill, each work bullet, deep dives into all 6 projects (Keycloak SSO, feature flags, infinite dropdown, chat, QuickSight, Kiro), and tricky questions that probe your claims.
