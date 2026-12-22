@@ -46,6 +46,6 @@ app.listen(port, () => { console.log(`This is port${port}`) })
 //Create get request to get the list of the added nooks and also a book by id
 //Create a delete request that receives the id and deletess the data
 // Try put and patch for updating the data
-//Try moving the routes to another file
-//
+//Try moving the routes to another file: use router from express
+//Try to create a separate model file for this as well
 
